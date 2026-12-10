@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "description": "System monitor with history: a daemon, time-series store, TUI and fleet view",
+    "homepage": "https://theontho.github.io/bedside/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/theontho/bedside/releases/download/v0.2.0/bedside-0.2.0-x86_64-pc-windows-msvc.zip",
+            "hash": "5032252d70120d68fe8bfc1742d670cbdbc07b957b6232df3858cfcba8d0b4d6",
+            "extract_dir": "bedside-0.2.0-x86_64-pc-windows-msvc"
+        },
+        "arm64": {
+            "url": "https://github.com/theontho/bedside/releases/download/v0.2.0/bedside-0.2.0-aarch64-pc-windows-msvc.zip",
+            "hash": "44ac5252477e2469bf30caf53cc8e3b17e09e1d3482a4b1b1c7a19b4ac00e777",
+            "extract_dir": "bedside-0.2.0-aarch64-pc-windows-msvc"
+        }
+    },
+    "bin": "bedside.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/theontho/bedside/releases/download/v$version/bedside-$version-x86_64-pc-windows-msvc.zip",
+                "extract_dir": "bedside-$version-x86_64-pc-windows-msvc"
+            },
+            "arm64": {
+                "url": "https://github.com/theontho/bedside/releases/download/v$version/bedside-$version-aarch64-pc-windows-msvc.zip",
+                "extract_dir": "bedside-$version-aarch64-pc-windows-msvc"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
